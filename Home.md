@@ -15,7 +15,7 @@ maven {
 ```
 and inside of dependencies add
 ```gradle
-implementation 'com.northeasternrobotics.wrappers:wrappers:0.1.0'
+implementation 'com.northeasternrobotics.wrappers:wrappers:0.1.+'
 ```
 
 ## Example
